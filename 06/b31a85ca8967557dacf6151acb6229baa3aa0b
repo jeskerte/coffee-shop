@@ -1,0 +1,1344 @@
+frontend/src/components/order/OrderDetailDrawer.vue
+  4fc7888df8e53154 1-180 gitai:{"mixed_line_ranges":[{"Single":23},{"Range":[43,44]},{"Single":58},{"Single":68},{"Single":70},{"Single":75},{"Single":81},{"Single":83},{"Range":[93,95]},{"Single":97},{"Single":110},{"Range":[112,113]},{"Range":[120,121]},{"Single":125},{"Single":128},{"Single":147},{"Range":[153,154]},{"Range":[157,158]},{"Range":[160,162]},{"Range":[168,169]},{"Single":171},{"Range":[173,174]}],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,180]}]}]}
+frontend/.eslintrc.cjs
+  a37e72312a223d97 1-22 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0aca56bbdcdc130822dc9b","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,22]}]}]}
+frontend/src/components/order/OrderCard.vue
+  4fc7888df8e53154 13-101 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[13,101]}]}]}
+.gitignore
+  a37e72312a223d97 1-19 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0aca56bbdcdc130822dc9b","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,19]}]}]}
+frontend/src/mock/orders.ts
+  4fc7888df8e53154 9-72 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[9,72]}]}]}
+frontend/src/utils/overdue.ts
+  c97aea6913caea09 1 gitai:{"mixed_line_ranges":[{"Single":1}],"operations":[{"operation_id":"6a0c791b43bb509dc346f004","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":1}]}]}
+frontend/src/api/orders.ts
+  4fc7888df8e53154 1-139 gitai:{"mixed_line_ranges":[{"Single":1}],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,139]}]}]}
+frontend/src/components/order/OrderFilters.vue
+  c97aea6913caea09 2 gitai:{"mixed_line_ranges":[{"Single":2}],"operations":[{"operation_id":"6a0c791b43bb509dc346f004","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":2}]}]}
+frontend/src/composables/useOrders.ts
+  c97aea6913caea09 3-33 gitai:{"mixed_line_ranges":[{"Single":3},{"Single":22},{"Single":33}],"operations":[{"operation_id":"6a0c791b43bb509dc346f004","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[3,33]}]}]}
+backend/README.md
+  a37e72312a223d97 1-22 gitai:{"mixed_line_ranges":[{"Single":1},{"Single":3},{"Range":[7,9]}],"operations":[{"operation_id":"6a0aca56bbdcdc130822dc9b","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,22]}]}]}
+backend/src/test/java/com/coffeeflow/backend/OrderControllerIntegrationTests.java
+  4fc7888df8e53154 42-67 gitai:{"mixed_line_ranges":[{"Single":67}],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[42,67]}]}]}
+frontend/src/pages/OrderBoardView.vue
+  c97aea6913caea09 9,97-98 gitai:{"mixed_line_ranges":[{"Single":9},{"Range":[97,98]}],"operations":[{"operation_id":"6a0c791b43bb509dc346f004","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":9},{"Range":[97,98]}]}]}
+  4fc7888df8e53154 2-5,12-76,139-167 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[2,5]},{"Range":[12,76]},{"Range":[139,167]}]}]}
+backend/src/main/java/com/coffeeflow/backend/service/OrderServiceImpl.java
+  4fc7888df8e53154 63-86 gitai:{"mixed_line_ranges":[{"Single":86}],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[63,86]}]}]}
+backend/src/main/java/com/coffeeflow/backend/seed/OrderSeedDataFactory.java
+  4fc7888df8e53154 21-182 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[21,182]}]}]}
+backend/src/main/java/com/coffeeflow/backend/dto/OrderDetailResponse.java
+  4fc7888df8e53154 10-18 gitai:{"mixed_line_ranges":[{"Single":18}],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[10,18]}]}]}
+frontend/src/types/order.ts
+  4fc7888df8e53154 8-19 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[8,19]}]}]}
+frontend/src/style.css
+  c97aea6913caea09 124-222,799-802 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0c791b43bb509dc346f004","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[124,222]},{"Range":[799,802]}]}]}
+  4fc7888df8e53154 288-795,811-865 gitai:{"mixed_line_ranges":[{"Range":[525,527]},{"Single":531},{"Single":535},{"Single":537},{"Single":539},{"Range":[541,542]},{"Single":544},{"Single":548},{"Single":604},{"Single":608},{"Range":[611,612]},{"Single":614},{"Range":[617,619]},{"Single":638},{"Range":[640,642]},{"Range":[645,646]},{"Single":648},{"Single":651},{"Single":655},{"Single":659},{"Single":662},{"Single":665},{"Single":675},{"Single":677},{"Single":701},{"Single":704},{"Single":706},{"Range":[709,710]},{"Single":716},{"Range":[720,722]},{"Single":727},{"Single":732},{"Single":740},{"Range":[743,744]},{"Range":[750,751]},{"Single":754},{"Single":758},{"Range":[760,762]},{"Single":765},{"Range":[767,769]},{"Single":772},{"Single":781},{"Range":[783,785]},{"Range":[789,793]},{"Single":813},{"Range":[864,865]}],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[288,795]},{"Range":[811,865]}]}]}
+frontend/.eslintignore
+  a37e72312a223d97 1-2 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0aca56bbdcdc130822dc9b","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,2]}]}]}
+README.md
+  a37e72312a223d97 1-37 gitai:{"mixed_line_ranges":[{"Single":1},{"Single":3},{"Range":[9,10]},{"Range":[16,17]},{"Single":19},{"Single":29},{"Single":36}],"operations":[{"operation_id":"6a0aca56bbdcdc130822dc9b","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,37]}]}]}
+frontend/README.md
+  a37e72312a223d97 1-20 gitai:{"mixed_line_ranges":[{"Single":3}],"operations":[{"operation_id":"6a0aca56bbdcdc130822dc9b","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,20]}]}]}
+frontend/src/utils/orderMedia.ts
+  4fc7888df8e53154 20-26 gitai:{"mixed_line_ranges":[{"Range":[20,21]},{"Single":25}],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[20,26]}]}]}
+frontend/src/tests/order-board.spec.ts
+  4fc7888df8e53154 6,60-116,136-202 gitai:{"mixed_line_ranges":[{"Single":202}],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":6},{"Range":[60,116]},{"Range":[136,202]}]}]}
+  c97aea6913caea09 9-56,123-135 gitai:{"mixed_line_ranges":[{"Single":9},{"Single":27},{"Single":46},{"Single":48},{"Range":[52,54]},{"Single":56},{"Range":[123,124]}],"operations":[{"operation_id":"6a0c791b43bb509dc346f004","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[9,56]},{"Range":[123,135]}]}]}
+backend/src/main/java/com/coffeeflow/backend/dto/OrderSummaryResponse.java
+  4fc7888df8e53154 10 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0c297043bb509dc346ed96","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":10}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "06b31a85ca8967557dacf6151acb6229baa3aa0b",
+  "prompts": {
+    "4fc7888df8e53154": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a0bfeb9bbdcdc130822e79f",
+        "model": "gpt-5.4__dev"
+      },
+      "human_author": "jeskerte <jeskerte@gmail.com>",
+      "messages": [],
+      "total_additions": 1513,
+      "total_deletions": 200,
+      "accepted_lines": 1135,
+      "overriden_lines": 112
+    },
+    "a37e72312a223d97": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a06df0089811883e2116d3c",
+        "model": "gpt-5.4__dev"
+      },
+      "human_author": "jeskerte <jeskerte@gmail.com>",
+      "messages": [],
+      "total_additions": 343,
+      "total_deletions": 21,
+      "accepted_lines": 214,
+      "overriden_lines": 15
+    },
+    "c97aea6913caea09": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a0c760043bb509dc346ee15",
+        "model": "gpt-5.4__dev"
+      },
+      "human_author": "jeskerte <jeskerte@gmail.com>",
+      "messages": [],
+      "total_additions": 469,
+      "total_deletions": 16,
+      "accepted_lines": 15,
+      "overriden_lines": 18
+    }
+  },
+  "attestation_metadata": {
+    ".gitignore": [
+      {
+        "hash": "a37e72312a223d97",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              19
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0aca56bbdcdc130822dc9b",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  19
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "README.md": [
+      {
+        "hash": "a37e72312a223d97",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              37
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 1
+          },
+          {
+            "Single": 3
+          },
+          {
+            "Range": [
+              9,
+              10
+            ]
+          },
+          {
+            "Range": [
+              16,
+              17
+            ]
+          },
+          {
+            "Single": 19
+          },
+          {
+            "Single": 29
+          },
+          {
+            "Single": 36
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0aca56bbdcdc130822dc9b",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  37
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "backend/README.md": [
+      {
+        "hash": "a37e72312a223d97",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              22
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 1
+          },
+          {
+            "Single": 3
+          },
+          {
+            "Range": [
+              7,
+              9
+            ]
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0aca56bbdcdc130822dc9b",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  22
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "backend/src/main/java/com/coffeeflow/backend/dto/OrderDetailResponse.java": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              10,
+              18
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 18
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  10,
+                  18
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "backend/src/main/java/com/coffeeflow/backend/dto/OrderSummaryResponse.java": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Single": 10
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 10
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "backend/src/main/java/com/coffeeflow/backend/seed/OrderSeedDataFactory.java": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              21,
+              182
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  21,
+                  182
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "backend/src/main/java/com/coffeeflow/backend/service/OrderServiceImpl.java": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              63,
+              86
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 86
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  63,
+                  86
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "backend/src/test/java/com/coffeeflow/backend/OrderControllerIntegrationTests.java": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              42,
+              67
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 67
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  42,
+                  67
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/.eslintignore": [
+      {
+        "hash": "a37e72312a223d97",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              2
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0aca56bbdcdc130822dc9b",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/.eslintrc.cjs": [
+      {
+        "hash": "a37e72312a223d97",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              22
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0aca56bbdcdc130822dc9b",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  22
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/README.md": [
+      {
+        "hash": "a37e72312a223d97",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              20
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 3
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0aca56bbdcdc130822dc9b",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  20
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/api/orders.ts": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              139
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 1
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  139
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/components/order/OrderCard.vue": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              13,
+              101
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  13,
+                  101
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/components/order/OrderDetailDrawer.vue": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              180
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 23
+          },
+          {
+            "Range": [
+              43,
+              44
+            ]
+          },
+          {
+            "Single": 58
+          },
+          {
+            "Single": 68
+          },
+          {
+            "Single": 70
+          },
+          {
+            "Single": 75
+          },
+          {
+            "Single": 81
+          },
+          {
+            "Single": 83
+          },
+          {
+            "Range": [
+              93,
+              95
+            ]
+          },
+          {
+            "Single": 97
+          },
+          {
+            "Single": 110
+          },
+          {
+            "Range": [
+              112,
+              113
+            ]
+          },
+          {
+            "Range": [
+              120,
+              121
+            ]
+          },
+          {
+            "Single": 125
+          },
+          {
+            "Single": 128
+          },
+          {
+            "Single": 147
+          },
+          {
+            "Range": [
+              153,
+              154
+            ]
+          },
+          {
+            "Range": [
+              157,
+              158
+            ]
+          },
+          {
+            "Range": [
+              160,
+              162
+            ]
+          },
+          {
+            "Range": [
+              168,
+              169
+            ]
+          },
+          {
+            "Single": 171
+          },
+          {
+            "Range": [
+              173,
+              174
+            ]
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  180
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/components/order/OrderFilters.vue": [
+      {
+        "hash": "c97aea6913caea09",
+        "line_ranges": [
+          {
+            "Single": 2
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 2
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c791b43bb509dc346f004",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/composables/useOrders.ts": [
+      {
+        "hash": "c97aea6913caea09",
+        "line_ranges": [
+          {
+            "Range": [
+              3,
+              33
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 3
+          },
+          {
+            "Single": 22
+          },
+          {
+            "Single": 33
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c791b43bb509dc346f004",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  3,
+                  33
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/mock/orders.ts": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              9,
+              72
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  9,
+                  72
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/pages/OrderBoardView.vue": [
+      {
+        "hash": "c97aea6913caea09",
+        "line_ranges": [
+          {
+            "Single": 9
+          },
+          {
+            "Range": [
+              97,
+              98
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 9
+          },
+          {
+            "Range": [
+              97,
+              98
+            ]
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c791b43bb509dc346f004",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 9
+              },
+              {
+                "Range": [
+                  97,
+                  98
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              2,
+              5
+            ]
+          },
+          {
+            "Range": [
+              12,
+              76
+            ]
+          },
+          {
+            "Range": [
+              139,
+              167
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  2,
+                  5
+                ]
+              },
+              {
+                "Range": [
+                  12,
+                  76
+                ]
+              },
+              {
+                "Range": [
+                  139,
+                  167
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/style.css": [
+      {
+        "hash": "c97aea6913caea09",
+        "line_ranges": [
+          {
+            "Range": [
+              124,
+              222
+            ]
+          },
+          {
+            "Range": [
+              799,
+              802
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0c791b43bb509dc346f004",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  124,
+                  222
+                ]
+              },
+              {
+                "Range": [
+                  799,
+                  802
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              288,
+              795
+            ]
+          },
+          {
+            "Range": [
+              811,
+              865
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Range": [
+              525,
+              527
+            ]
+          },
+          {
+            "Single": 531
+          },
+          {
+            "Single": 535
+          },
+          {
+            "Single": 537
+          },
+          {
+            "Single": 539
+          },
+          {
+            "Range": [
+              541,
+              542
+            ]
+          },
+          {
+            "Single": 544
+          },
+          {
+            "Single": 548
+          },
+          {
+            "Single": 604
+          },
+          {
+            "Single": 608
+          },
+          {
+            "Range": [
+              611,
+              612
+            ]
+          },
+          {
+            "Single": 614
+          },
+          {
+            "Range": [
+              617,
+              619
+            ]
+          },
+          {
+            "Single": 638
+          },
+          {
+            "Range": [
+              640,
+              642
+            ]
+          },
+          {
+            "Range": [
+              645,
+              646
+            ]
+          },
+          {
+            "Single": 648
+          },
+          {
+            "Single": 651
+          },
+          {
+            "Single": 655
+          },
+          {
+            "Single": 659
+          },
+          {
+            "Single": 662
+          },
+          {
+            "Single": 665
+          },
+          {
+            "Single": 675
+          },
+          {
+            "Single": 677
+          },
+          {
+            "Single": 701
+          },
+          {
+            "Single": 704
+          },
+          {
+            "Single": 706
+          },
+          {
+            "Range": [
+              709,
+              710
+            ]
+          },
+          {
+            "Single": 716
+          },
+          {
+            "Range": [
+              720,
+              722
+            ]
+          },
+          {
+            "Single": 727
+          },
+          {
+            "Single": 732
+          },
+          {
+            "Single": 740
+          },
+          {
+            "Range": [
+              743,
+              744
+            ]
+          },
+          {
+            "Range": [
+              750,
+              751
+            ]
+          },
+          {
+            "Single": 754
+          },
+          {
+            "Single": 758
+          },
+          {
+            "Range": [
+              760,
+              762
+            ]
+          },
+          {
+            "Single": 765
+          },
+          {
+            "Range": [
+              767,
+              769
+            ]
+          },
+          {
+            "Single": 772
+          },
+          {
+            "Single": 781
+          },
+          {
+            "Range": [
+              783,
+              785
+            ]
+          },
+          {
+            "Range": [
+              789,
+              793
+            ]
+          },
+          {
+            "Single": 813
+          },
+          {
+            "Range": [
+              864,
+              865
+            ]
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  288,
+                  795
+                ]
+              },
+              {
+                "Range": [
+                  811,
+                  865
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/tests/order-board.spec.ts": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Single": 6
+          },
+          {
+            "Range": [
+              60,
+              116
+            ]
+          },
+          {
+            "Range": [
+              136,
+              202
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 202
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 6
+              },
+              {
+                "Range": [
+                  60,
+                  116
+                ]
+              },
+              {
+                "Range": [
+                  136,
+                  202
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "c97aea6913caea09",
+        "line_ranges": [
+          {
+            "Range": [
+              9,
+              56
+            ]
+          },
+          {
+            "Range": [
+              123,
+              135
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 9
+          },
+          {
+            "Single": 27
+          },
+          {
+            "Single": 46
+          },
+          {
+            "Single": 48
+          },
+          {
+            "Range": [
+              52,
+              54
+            ]
+          },
+          {
+            "Single": 56
+          },
+          {
+            "Range": [
+              123,
+              124
+            ]
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c791b43bb509dc346f004",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  9,
+                  56
+                ]
+              },
+              {
+                "Range": [
+                  123,
+                  135
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/types/order.ts": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              8,
+              19
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  8,
+                  19
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/utils/orderMedia.ts": [
+      {
+        "hash": "4fc7888df8e53154",
+        "line_ranges": [
+          {
+            "Range": [
+              20,
+              26
+            ]
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Range": [
+              20,
+              21
+            ]
+          },
+          {
+            "Single": 25
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c297043bb509dc346ed96",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  20,
+                  26
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "frontend/src/utils/overdue.ts": [
+      {
+        "hash": "c97aea6913caea09",
+        "line_ranges": [
+          {
+            "Single": 1
+          }
+        ],
+        "mixed_line_ranges": [
+          {
+            "Single": 1
+          }
+        ],
+        "operations": [
+          {
+            "operation_id": "6a0c791b43bb509dc346f004",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "4fc7888df8e53154": {
+      "tool": "trae",
+      "conversation_id": "6a0bfeb9bbdcdc130822e79f",
+      "session_id": "6a0bfeb9bbdcdc130822e79f",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "a37e72312a223d97": {
+      "tool": "trae",
+      "conversation_id": "6a06df0089811883e2116d3c",
+      "session_id": "6a06df0089811883e2116d3c",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "c97aea6913caea09": {
+      "tool": "trae",
+      "conversation_id": "6a0c760043bb509dc346ee15",
+      "session_id": "6a0c760043bb509dc346ee15",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
